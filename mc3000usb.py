@@ -246,6 +246,8 @@ class SlotSettings:
                 value = self.get_temperature_unit_label()
             elif name == "trickle_time":
                 value = self.get_trickle_time_label()
+            elif name == "trickle_current":
+                value = value * 10
 
             if name in Definitions.FIELD_ALIASES:
                 alias = Definitions.FIELD_ALIASES[name]
