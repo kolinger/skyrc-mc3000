@@ -155,14 +155,14 @@ class SlotSettings:
     def get_capacity_label(self):
         if self.capacity == 0:
             return "OFF"
-        elif self.capacity in Definitions.CAPACITIES:
+        elif self.capacity >= 0 and self.capacity < len(Definitions.CAPACITIES):
             return Definitions.CAPACITIES[self.capacity]
         return "Capacity%s" % self.capacity
 
     def get_cycle_mode_label(self):
         if self.cycle_mode == 0:
             return "OFF"
-        elif self.cycle_mode in Definitions.CYCLE_MODES:
+        elif self.cycle_mode >= 0 and self.cycle_mode < len(Definitions.CYCLE_MODES):
             return Definitions.CYCLE_MODES[self.cycle_mode]
         return "CycleMode%s" % self.cycle_mode
 
@@ -176,7 +176,7 @@ class SlotSettings:
     def get_trickle_time_label(self):
         if self.trickle_time == 0:
             return "OFF"
-        elif self.trickle_time in Definitions.TRICKLE_TIMES:
+        elif self.trickle_time >= 0 and self.trickle_time < len(Definitions.TRICKLE_TIMES):
             return Definitions.TRICKLE_TIMES[self.trickle_time]
         return "TrickleTime%s" % self.trickle_time
 
